@@ -1,0 +1,38 @@
+$schema: https://azuremlschemas.azureedge.net/latest/pipelineJob.schema.json
+type: pipeline
+
+display_name: potholes_analysis
+description: Pipeline to analyze potholes using a registered model
+experiment_name: Notebook1Pipeline
+
+settings:
+  default_compute: azureml:Standard-E4s-v3-vm1
+
+outputs:
+  outputs_folder:
+    type: uri_folder
+    mode: rw_mount
+
+inputs:
+  input_file:
+    type: uri_file
+    path: azureml://datastores/mydatatripdataset/paths/blr_trip_data.csv
+
+jobs:
+  analysis:
+    code: ./Code
+    command: >-
+      python analysis_potholes2.py
+      --input_file ${{inputs.input_file}}
+      --output_folder ${{outputs.output_folder}}
+      --model_name pothole-detection-cnn-rnn  # Pass model name instead
+    environment: azureml:analysis-environment-py310@latest
+
+    inputs:
+      input_file: ${{parent.inputs.input_file}}
+
+    outputs:
+      output_folder:
+        type: uri_folder
+        mode: rw_mount
+        path: ${{parent.outputs.outputs_folder}}

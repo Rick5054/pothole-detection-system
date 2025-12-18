@@ -1,0 +1,6 @@
+# Azure Event Hub Configuration
+# Copy this file to local.properties and fill in your credentials
+
+eventhub.name=your-eventhub-name
+eventhub.namespace=your-eventhub-namespace
+eventhub.connection.string=your-connection-string-here

@@ -1,0 +1,33 @@
+dependencies:
+  - python=3.10
+  - pip:
+      - tensorflow==2.14.0
+      - tensorflow-addons==0.22.0
+      - tensorflow-estimator==2.14.0
+      - tensorflow-io-gcs-filesystem==0.37.1
+      - keras==2.14.0
+      - numpy==1.23.5
+      - pandas==1.4.4
+      - scikit-learn==1.0.2
+      - imbalanced-learn==0.8.1
+      - joblib==1.1.0
+      - scipy==1.9.3
+      - scikit-image==0.24.0
+      - matplotlib==3.4.3
+      - seaborn==0.11.2
+      - scikit-optimize==0.9.0
+      - geopy==2.2.0
+      - cloudpickle==2.2.1
+      - mlflow
+      - azureml-core==1.57.0.post1
+      - azureml-dataset-runtime==1.57.0
+      - azureml-dataprep==5.1.6
+      - azureml-dataprep-native==41.0.0
+      - azureml-dataprep-rslex==2.22.5
+      - azureml-telemetry==1.57.0
+      - azureml-widgets==1.57.0
+      - azureml-defaults==1.57.0
+      - azureml-mlflow==1.57.0
+      - azureml-inference-server-http==1.2.1
+      - pyodbc
+name: pothole-inference-env

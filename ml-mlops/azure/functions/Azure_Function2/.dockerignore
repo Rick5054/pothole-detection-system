@@ -1,0 +1,12 @@
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.env
+.git
+.vscode
+*.log
+*.md
+*.json
+Dockerfile
+local.settings.json

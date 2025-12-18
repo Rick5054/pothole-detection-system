@@ -1,0 +1,4 @@
+$schema: https://azuremlschemas.azureedge.net/latest/environment.schema.json
+name: analysis-environment-py310
+build:
+  path: ../DockerContext
